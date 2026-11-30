@@ -235,3 +235,4 @@ AgiBot 等机构 11 月 30 日发布的论文提出 Rollback 训练范式：把�
 ---
 
 **资料库上传失败：当前环境中不存在 LibraryUpload 工具（工具检索仅返回只读的 library_export），无法执行资料库归档；共享通道已改用【上传失败】前缀文件名。**
+GitHub：已推送 daily/2026-12-01/AI新闻.md
