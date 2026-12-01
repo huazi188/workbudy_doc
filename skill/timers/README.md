@@ -1,6 +1,6 @@
 # 情报日报定时器 Skill 集
 
-由 29 个定时任务逐个派生的 Skill。每个目录的 SKILL.md 与对应定时器 prompt 逐字一致（2026-11-30 快照），**token 已脱敏**为占位符，使用前请在存档脚本中替换为你的 GitHub classic token。体系级管理（新增专题、批量对齐、排查缺件）见 `skill/daily-intel-timers/`。
+由 29 个定时任务逐个派生的 Skill。每个目录的 SKILL.md 与对应定时器 prompt 逐字一致（2026-12-01 更新，含【搜索与数据获取】章节：工具分工、专属来源、检索式、读取方法、抽取字段），**token 已脱敏**为占位符，使用前请在存档脚本中替换为你的 GitHub classic token。体系级管理（新增专题、批量对齐、排查缺件）见 `skill/daily-intel-timers/`。
 
 | Skill 目录 | 定时器 ID | 时间 | 任务 | 说明 |
 |---|---|---|---|---|
