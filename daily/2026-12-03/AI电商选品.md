@@ -85,3 +85,9 @@ Kupkaike 12 月 2 日对 Etsy"旧衣改造追踪模板"（upcycled clothing trac
 ---
 
 **资料库上传失败：LibraryUpload 工具在本轮工具清单（直接工具与延迟工具）中均不存在，无可用上传通道，已重试检索 2 次未果**
+
+资料库：上传失败 2026-12-03_AI电商选品.md（见上方失败说明）
+
+GitHub：已推送 daily/2026-12-03/AI电商选品.md
+
+共享通道：已推送【上传失败】2026-12-03_AI电商选品.md（ntfy 确认 ID：uBltAI85iosK）
