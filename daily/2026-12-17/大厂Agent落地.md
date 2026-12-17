@@ -141,4 +141,4 @@ AWS 官方博客披露，运营 TwinSpires 在线投注的 Churchill Downs（纳
 四、本篇结论：大厂对 Agent 的治理已经从「谁在管」走到「拿什么证明」——阿里要求提交证据、AWS 要求隔离环境里跑出 PoC、Decagon 要求改动留下 diff、字节要求 AI 同事先过管理员审批。能卖的不是又一个模型，而是把「证明」固化下来的门、账本和验收：这一层的标准件，现在还是空的。
 
 资料库：已上传 2026-12-17_大厂Agent落地.md（ID：DFdxRNfgajO8ha4IxCVZxy）
-GitHub：待推送
+GitHub：已推送 daily/2026-12-17/大厂Agent落地.md
