@@ -153,3 +153,4 @@
 **工具分工**：WebSearch（10轮32个关键词，含 d2/d3/d7 freshness）；WebFetch 原文抽取 10 篇（澎湃/央视捏捏、腾讯/三节课、网易/一财、腾讯/观点网取暖、腾讯/青年报鱼骨、东南网三角梅、菏泽网、出海网、喜马拉雅、微博/论坛帖）；curl 直取 Reddit 公开 JSON 接口 1 次（返回非 JSON，未取到数据，未采用）；library_search 1 次（核对 12-07 至 12-19 历史日报，确认"脆皮捏捏""三角梅""取暖器"未重复；12-19 已写"床单夹/眼镜收纳/Temu 德国仓退货"，本日不重复）；Trenz.ai、Optimsy、Kupkaike 三个结构化数据页直接抓取（替代 API）。
 
 资料库：已上传 2026-12-21_AI电商选品.md（ID：yCG7QAJ9ylRDAxjyBf57KJ）
+GitHub：已推送 daily/2026-12-21/AI电商选品.md
