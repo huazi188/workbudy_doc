@@ -109,5 +109,5 @@ IIoT World 在 2026-12-18 整理了 AI Manufacturing & Supply Chain Summit 2026�
 
 **四、本篇结论**：这一轮车间里的进展，几乎全是把"接口"和"记录"往前挪了一步——云化 PLC 挪到现场留一层边缘（国内1）、网关挪进 36 小时停机窗口（国内2）、传感器挪到不接 PLC 的机台上（国外2）、数据挪到 historian 旁边只读旁路（国外3）；而模型本身，一个还在被问"我该信谁"（国内3），一个正把钱从 token 改挂到停机小时上（国外1）。对想进厂做交付的人来说，接法与窗口是现在就能卖的（国内2、国外2），交接与责任是还没人卖的——前者决定这个月有没有单，后者决定明年还有没有单。
 
-资料库：待校验
-GitHub：待校验
+**资料库上传失败：Tool "LibraryUpload" not found in the deferred tools index（本会话工具索引中无 LibraryUpload，ToolSearch 两次检索仅返回 library_export，按间隔重试后同错）**
+GitHub：已推送 daily/2026-12-21/FDE工厂落地.md
