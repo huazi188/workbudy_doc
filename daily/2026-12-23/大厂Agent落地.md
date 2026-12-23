@@ -110,3 +110,4 @@ Google DeepMind 12 月 21 日发布博客与白皮书（作者 Pushmeet Kohli、
 **四、本篇结论**：Agent 的规模上限现在不由模型决定，而由"执行前能否拦住、事后能否交出证据"决定；先卖拦截、计量和台账的小工具，比再做一个 Agent 更容易收到钱。
 
 资料库：已上传 2026-12-23_大厂Agent落地.md（ID：6yuDB8QyF7rFFSke0LjK2Q）
+GitHub：已推送 daily/2026-12-23/大厂Agent落地.md
