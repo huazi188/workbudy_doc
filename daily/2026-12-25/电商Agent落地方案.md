@@ -180,6 +180,6 @@ Shell 是 Shopify Labs 孵化的第一个产品，形态是"给每家店配一�
 
 存档痕迹：
 资料库：已上传 2026-12-25_电商Agent落地方案.md（ID：A4Bz71sf26AjfUIZIKdMd1）
-GitHub：待回填
+GitHub：已推送 daily/2026-12-25/电商Agent落地方案.md
 
 —— 检索记录（供核对）：主检索式 `ecommerce agent workflow case`（d2，8 条）、`电商 Agent 方案 落地`（d2，10 条）、`AI agent listing customer service`（d2，10 条）、`shopify AI agent`（d2，10 条）；补充轮 `电商 客服 Agent 架构 工具调用 退货 审核 护栏`（d7）、`大促 AI Agent 值班 扩容 电商 双12`（d7）、`亚马逊 卖家 listing Agent 工作流 架构 SP-API`（d7）、`Shopify agent architecture MCP tool calling merchant automation`（d7）、`电商 AI Agent 上新 2026年12月 24日 商家 多店铺 退货`（d7）、`ecommerce AI agent launch December 2026 Shopify seller workflow`（d7）、`聚水潭 旺店通 光云 AI Agent 电商 2026年12月`（d7）、`Narvar NAVI agent returns workflow architecture 2026`（d7）、`12月24日 电商 AI 智能体 商家 客服 上新`（d1，9 条）、`12月23日 电商 AI Agent 发布 工作流`（d1）、`商家 自建 Agent 踩坑 复盘 电商 客服 上线 三个月`（d7）、`淘宝 天猫 商家 AI Agent 多店铺 矩阵 2026年12月`（d7）。
