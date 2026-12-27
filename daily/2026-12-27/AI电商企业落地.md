@@ -140,4 +140,4 @@
 
 资料库：已上传 2026-12-27_AI电商企业落地.md（ID：R7xsLh5kd722vCzu0SFHIW）
 ntfy：已推送 2026-12-27_AI电商企业落地.md
-GitHub：待推送
+GitHub：已推送 daily/2026-12-27/AI电商企业落地.md
