@@ -109,3 +109,5 @@
 - 结构化源（curl/python）：Shopify Atom 511888字节、Seller Central公告169783字节，48小时内日期命中均为0；Shopify blog RSS与news feed返回404，Etsy blog/news feed读取超时，未作为48小时案例来源。
 
 资料库：已上传 2026-12-27_AI电商小企业落地.md（ID：6H6uVbvviOJukku3Ge8ypU）
+ntfy：已推送 2026-12-27_AI电商小企业落地.md
+GitHub：已推送 daily/2026-12-27/AI电商小企业落地.md
