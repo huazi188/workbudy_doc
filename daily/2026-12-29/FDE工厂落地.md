@@ -132,3 +132,4 @@ LEADBeyond 在 12 月 23 日更新的德国 Mittelstand 服务商对比里，把
 （本篇 8 条，国内 4 条、国外 4 条。）
 
 资料库：已上传 2026-12-29_FDE工厂落地.md（ID：7PbHE8elhBRGqgULySmx6u）
+GitHub：已推送 daily/2026-12-29/FDE工厂落地.md
